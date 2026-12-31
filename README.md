@@ -66,6 +66,8 @@ A full-stack accommodation listing application developed to explore backend deve
 
 **Technologies:** Node.js, Express.js, MongoDB, Mongoose, EJS, Passport.js
 
+[View Repository](https://github.com/prashantpaudel0200/stayora) | [Live Demo](https://stayora.prashantpaudel.info.np/)
+
 ### Spotify Clone
 
 A Spotify-inspired frontend application built to practise web development and interactive user interfaces.
@@ -76,19 +78,17 @@ A Spotify-inspired frontend application built to practise web development and in
 
 ---
 
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prashantpaudel0200&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=prashantpaudel0200&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantpaudel0200&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
-
-<br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prashantpaudel0200&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=prashantpaudel0200&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
 
 </div>
+
 
 ---
 
