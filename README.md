@@ -84,9 +84,6 @@ A Spotify-inspired frontend application built to practise web development and in
 <div align="center">
 
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prashantpaudel0200&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-
-
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=prashantpaudel0200&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
 
 </div>
