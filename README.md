@@ -1,180 +1,103 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:09090b,45:312e81,100:06b6d4&text=PRASHANT%20PAUDEL&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20THE%20WEB%2C%20ONE%20COMMIT%20AT%20A%20TIME&descSize=13&descAlignY=58&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1e3a5f,100:2563eb&text=Prashant%20Paudel&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate;Full+Stack+Developer+in+the+Making;MERN+Stack+Enthusiast;Building+Projects.+Breaking+Things.+Learning.;Always+Learning.+Always+Building." />
+### Full-Stack Developer | MERN Stack | Open Source
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/prashantpaudel0200)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://prashantpaudel.info.np)
+
+</div>
+
+---
+
+## About Me
+
+I'm a Computer Science undergraduate focused on full-stack web development and building practical software applications.
+
+I enjoy working across the development stack, from designing user interfaces to developing backend services and managing databases. I'm continuously improving my technical skills through hands-on projects, problem-solving, and exploring modern development tools.
+
+- Currently focused on full-stack development.
+- Interested in open-source software and collaborative development.
+- Practising Data Structures and Algorithms using C++.
+- Open to software development internships and collaboration opportunities.
+
+## Technical Skills
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Frontend Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+## Featured Projects
+
+### Stayora
+
+A full-stack accommodation listing application developed to explore backend development and application architecture.
+
+- Implemented listing management and CRUD functionality.
+- Integrated MongoDB using Mongoose.
+- Developed authentication and session management.
+- Built server-rendered interfaces using EJS.
+
+**Technologies:** Node.js, Express.js, MongoDB, Mongoose, EJS, Passport.js
+
+### Spotify Clone
+
+A Spotify-inspired frontend application built to practise web development and interactive user interfaces.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[View Repository](https://github.com/prashantpaudel0200/Spotify-Clone) | [Live Demo](https://prashantpaudel0200.github.io/Spotify-Clone/)
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prashantpaudel0200&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantpaudel0200&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=prashantpaudel0200&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/prashantpaudel0200?style=for-the-badge&color=7c3aed&label=FOLLOWERS" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prashantpaudel0200&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
 ---
 
-## 👨‍💻 `whoami`
-
-```js
-const prashant = {
-    name: "Prashant Paudel",
-    location: "Nepal 🇳🇵",
-    education: "B.Sc. CSIT @ St. Xavier's College",
-    role: "Full Stack Developer in the Making",
-    interests: [
-        "Web Development",
-        "MERN Stack",
-        "Open Source",
-        "Problem Solving"
-    ],
-    currentlyBuilding: ["Stayora", "Web Projects"],
-    mindset: "Learn → Build → Debug → Improve",
-    openTo: ["Internships", "Collaborations", "Open Source"]
-};
-```
-
-I'm a Computer Science undergraduate passionate about building things for the web.
-
-Currently exploring full-stack development, strengthening my problem-solving skills, and turning what I learn into real-world projects.
-
-I believe the best way to learn software development is to build, experiment, break things, debug them, and build again.
-
-> "First make it work. Then make it better. Then make it beautiful."
-
----
-
-## ⚡ `./tech-stack`
+## Connect
 
 <div align="center">
 
-### Languages & Frontend
+[![GitHub](https://img.shields.io/badge/GitHub-PrashantPaudel-181717?style=for-the-badge&logo=github)](https://github.com/prashantpaudel0200)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,cpp,python&theme=dark" />
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
-
-### Tools & Development
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
-
-</div>
-
----
-
-## 🚀 `ls ./projects`
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏡 Stayora
-
-A full-stack accommodation listing application built while exploring backend development.
-
-**Technologies:**
-- Node.js & Express
-- MongoDB & Mongoose
-- EJS
-- Passport.js Authentication
-
-**Learning:** CRUD operations, authentication, database relationships and backend architecture.
-
-</td>
-<td width="50%">
-
-### 🎧 Spotify Clone
-
-A Spotify-inspired frontend project built to practise responsive layouts and interactive web development.
-
-**Technologies:**
-- HTML
-- CSS
-- JavaScript
-
-**Live Demo:** [Explore Project](https://prashantpaudel0200.github.io/Spotify-Clone/)
-
-**Repository:** [View Source](https://github.com/prashantpaudel0200/Spotify-Clone)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/prashantpaudel0200?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-18181b?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 📊 `git stats`
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=prashantpaudel0200&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantpaudel0200&layout=compact&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=c9d1d9" />
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=prashantpaudel0200&hide_border=true&background=0D1117&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E" />
-
-</div>
-
----
-
-## 🧠 `currently-learning`
-
-- ⚛️ Strengthening React fundamentals.
-- 🌐 Building full-stack applications using the MERN ecosystem.
-- 🧩 Practising Data Structures & Algorithms with C++.
-- 🌍 Exploring open-source contributions.
-- 🛠️ Improving software engineering practices through real projects.
-
----
-
-## 🎯 `2027.exe`
-
-```text
-[ ] Become a stronger full-stack developer
-[ ] Contribute consistently to open source
-[ ] Secure my first software development internship
-[ ] Build and ship meaningful projects
-[ ] Improve DSA and problem-solving skills
-[ ] Collaborate with developers worldwide
-```
-
----
-
-## 🌐 `./connect`
-
-<div align="center">
-
-<a href="https://github.com/prashantpaudel0200">
-<img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://prashantpaudel.info.np">
-<img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Have an interesting project or an opportunity to collaborate? Let's connect!**
-
-</div>
-
----
-
-<div align="center">
-
-### `while (alive) { keepBuilding(); }`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:09090b&height=110&section=footer" />
-
-<sub>Crafted with curiosity & passion for code. 🇳🇵</sub>
+[![Portfolio](https://img.shields.io/badge/Website-Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://prashantpaudel.info.np)
 
 </div>
